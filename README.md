@@ -103,8 +103,8 @@ authorization in place. The maintainers are not responsible for misuse.
 ## Getting DogOS
 
 There is **no ISO to download yet**. The GitHub Releases for this repo are
-source prereleases (v0.1.0 and v0.1.1 "Doberman"); no bootable image is
-attached to either. To run DogOS today you build the ISO yourself from this
+source prereleases (v0.1.0, v0.1.1, and v0.1.2); no bootable image is
+attached to any of them. To run DogOS today you build the ISO yourself from this
 source tree on a Debian host — see [Building from source](#building-from-source)
 below for the honest requirements (real hardware, ~25 GB free disk for the
 full flavor). The first GPG-signed ISO with published checksums is on the
@@ -471,6 +471,10 @@ project.
   MIT license, expanded README, CI gate (`bash -n` + shellcheck,
   SHA-pinned actions), SECURITY.md, issue/PR templates. No ISO attached
   yet.
+- **v0.1.2 (2026-10-25)** — source-only snapshot; no ISO attached yet.
+  DogOS has never been built or booted; two build-verify items
+  (nftables DHCP/ND allowances, GRUB menuentry choice) ride the first
+  real ISO build on owner hardware.
 - **Design-complete, scaffold-validated** — `lb config` passes against
   live-build 3.x; package lists verified against Debian forky/Kali rolling.
 - **No bootable ISO yet** — the first ISO build targets real hardware.
