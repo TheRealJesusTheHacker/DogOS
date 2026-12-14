@@ -73,7 +73,7 @@ chosen in Calamares). Behaviour is validated on the first ISO build
 6. Measure ISO size; split `dogos-lite` only if live-boot suffers
 7. GPG-sign the ISO; publish fingerprint out-of-band
 8. DONE (2026-10-10): amnesiac mechanics (MAC randomization, live-boot hostname
-   service), dogos-leaktest, OSINT bookmark pack (30 services), MATE menu
+   service), dogos-leaktest, OSINT bookmark pack (31 services), MATE menu
    categories, dogos-scripts 0.2.0
 9. DONE (2026-10-10): `toram` amnesiac boot-menu entry (binary hook clones the
    default syslinux/GRUB entries, defensive); wordlists (subdomains ~190,
