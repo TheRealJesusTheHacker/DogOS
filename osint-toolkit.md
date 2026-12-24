@@ -56,6 +56,7 @@ Status markers: [packaged] = in Debian/Kali repos or pip-installable; [service] 
 ## People search (bookmark pack — mostly web services)
 - WebMii, PeekYou, TruePeopleSearch, That's Them, FastPeopleSearch [service]
 - Pipl [service, paid] — identity resolution
+- [UserSearch](https://usersearch.com/) [service, freemium] — username, email and phone research through public sources and integrated premium data; some username searches need no account, full access requires an account and premium data is paid
 - Social Searcher [service] — social mentions
 
 ## Social media

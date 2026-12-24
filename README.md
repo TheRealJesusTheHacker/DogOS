@@ -154,7 +154,7 @@ Installable tools (`theharvester`, `recon-ng`, `spiderfoot`, `sublist3r`,
 `sherlock`, `photon`, `finalrecon`) plus a resource directory at
 `/usr/share/dogos/osint/`:
 
-- `bookmarks.html` — 30-service Firefox bookmark pack (import via
+- `bookmarks.html` — 31-service Firefox bookmark pack (import via
   Bookmarks → Manage → Import)
 - `wordlists/subdomains-starter.txt` (~190 entries),
   `wordlists/usernames-common.txt` (~95 entries)
